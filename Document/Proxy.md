@@ -222,7 +222,6 @@
 | [* 19.9/月-100G/月 速鹰666 同](https://suying666.com/auth/register)                                                 |
 | [19.9/月-100G/月 速云梯 同](https://suyunti981.xyz/auth/register?code=uYMg) [](https://suyunti.com/)                |
 | [19.99/月-100G/月 签到送流量 飞机云 同](https://feijiyun38.xyz/auth/register?code=XFbr) [](https://feijicloud.com/) |
-| [20/月-100G/月 fastlink 同](https://flcn.cc/auth/login)                                                             |
 | [19.9/月-100G/月 LIME](https://ykxqn.com/#/register?code=sbWv8dL7)                                                  |
 | [19.9/月-100G/月 DOVE 加速器](https://doveapp.net/index.php)                                                        |
 | [23/月-300G/月 飞毯](https://tanzpro.com/auth/register) [](https://tanz.369.cyou/)                                  |

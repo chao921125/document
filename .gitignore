@@ -1,52 +1,33 @@
-# Project directories
-node_modules
-dist
-dist-ssr
-tests
-test
-*.local
+# ==========================================================================
+# .gitignore —— recreation
+# --------------------------------------------------------------------------
+# 分区索引：
+#   01  AI 工具（可整块复用，独立片段见 docs/gitignore-ai.txt）
+#   02  编程语言与构建产物
+#   03  编辑器与 IDE（含操作系统）
+#   04  项目本地数据
+# ==========================================================================
 
-# local env files
-.env.local
-.env.*.local
 
-# Log files
-logs
-*.log
-*.log*
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-lerna-debug.log*
-.stylelintcache*
+# ==========================================================================
+# 01. AI 工具（可整块复用）
+# ==========================================================================
+# 本分区所有规则均针对 AI 编程工具的本地运行态、会话记录与缓存，
+# 一律属于个人数据，不入库；各工具配置文件中需要共享的部分已在组内注明。
 
-# Editor directories and files
-.DS_Store
-.hbuilderx
-.vscode/*
-!.vscode/extensions.json
-.idea
-.vscode
-.project
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
-.cache
-.local
-stats.html
-temp.md
-
-# ---------- Claude Code (Anthropic) ----------
-# 会话/状态/缓存（个人数据，不入库）
+# ---- 1.1 Claude Code（Anthropic） ----
+# 建议提交：CLAUDE.md（项目记忆）、.claude/settings.json（团队共享配置）
+# 会话、状态与缓存（个人数据，不入库）
 .claude.json
 .claude.json.backup
 .claude/settings.local.json
 .claude/history.jsonl
+CLAUDE.local.md
 .claude/todos/
 .claude/backups/
+.claude/checkpoints/
+.claude/local/
+.claude/projects/
 .claude/cache/
 .claude/debug/
 .claude/file-history/
@@ -64,52 +45,446 @@ temp.md
 .claude/stats-cache.json
 .claude/mcp-needs-auth-cache.json
 .claude/security_warnings_*.json
+.claude/*.log
+# 凭据文件，严禁入库
 .claude/.credentials.json
 .claude/credentials.json
 
-# ---------- OpenAI Codex CLI ----------
-# 本地会话/状态（AGENTS.md 本身建议提交）
+# ---- 1.2 OpenAI Codex CLI ----
+# 建议提交：AGENTS.md（项目指令）
+# 本地会话/状态与个人覆盖文件（不入库）
 .codex/
 .codex-*
+AGENTS.override.md
 
-# ---------- Cursor ----------
-# 索引/缓存
+# ---- 1.3 Cursor ----
+# 建议提交：.cursor/rules/、.cursorrules、.cursorignore、.cursorindexingignore
+# 索引与缓存
 .cursor/cache/
 .cursor/indexes/
 .cursorindexes/
-# （.cursor/rules/、.cursorrules、.cursorignore、.cursorindexingignore 建议提交）
+# 本地索引服务进程数据
+.cursor-server/
+# Cursor / Copilot 共用的会话历史（SpecStory 插件）
+.specstory/
 
-# ---------- GitHub Copilot ----------
-# 本地追踪/中间产物
+# ---- 1.4 GitHub Copilot ----
+# 建议提交：.github/copilot-instructions.md、.github/instructions/
+# 本地追踪与中间产物
 .copilot/
 .copilot-tracking/
 .copilot-*
-# （.github/copilot-instructions.md、.github/instructions/ 建议提交）
 
-# ---------- Gemini CLI / Gemini Code Assist ----------
-# 本地缓存
+# ---- 1.5 Gemini CLI / Gemini Code Assist ----
+# 建议提交：GEMINI.md（项目指令）
+# 本地缓存、临时文件
 .gemini/cache/
 .gemini/tmp/
+# 本地对话历史与用户级设置
+.gemini/history/
+.gemini/settings.json
 
-# ---------- WorkBuddy ----------
+# ---- 1.6 WorkBuddy ----
 .workbuddy/
 
-# ---------- 其他 AI 工具 ----------
-# Trae / Qoder / CodeBuddy 等国产 AI IDE
+# ---- 1.7 国产 AI IDE / 插件 ----
+# Trae（字节）
 .trae/
+.trae-cn/
+# 字节 Trae 的元数据目录
+.arts/
+# Qoder（阿里）
 .qoder/
+.qoder*/
+# CodeBuddy（腾讯）
 .codebuddy/
+# 通义灵码
+.tongyi/
+# 文心快码 Comate
+.comate/
+# MarsCode（字节）
+.marscode/
+# CodeFlicker（快手）
+.codeflicker/
+# 通义/灵码系列
+.qwen/
+# iFlow（心流）
+.iflow/
+# 其他国产 AI 助手
+.aiassistant/
+# 快手 KwaiPilot
+.kwaipilot/
+
+# ---- 1.8 其他国际 AI 工具 ----
 # Amazon Q Developer
 .amazonq/
 # Tabnine
 .tabnine/
 # Sourcegraph Cody
 .cody/
-# 通用的 AI 生成中间产物目录
+# Aider
+.aider*
+# Continue
+.continue/
+# Windsurf（Codeium）
+.windsurf/
+.codeium/
+# Kiro（AWS）
+.kiro/
+# JetBrains AI（Junie）
+.junie/
+# Crush（Charm）
+.crush/
+# Goose（Block）
+.goose/
+# OpenCode
+.opencode/
+# Amp（Sourcegraph）
+.amp/
+# Augment Code
+.augment/
+# Plandex
+.plandex/
+# Roo Code
+.roo/
+
+# ---- 1.9 通用 AI 生成中间产物（不属于特定工具） ----
 .ai-generated/
 .ai-cache/
-.sessions/
-.office-claw/
 .agent-cache/
 .agent_history/
+.sessions/
+.office-claw/
 
+# ---- 1.10 本地推理与模型缓存 ----
+# 模型权重与推理缓存体积巨大，严禁入库
+.ollama/
+.lmstudio/
+.huggingface/
+.llm-cache/
+.mcp-cache/
+# 模型权重文件
+*.gguf
+*.safetensors
+
+
+# ==========================================================================
+# 02. 编程语言与构建产物
+# ==========================================================================
+
+# ---- 2.1 Python ----
+# 建议提交：pyproject.toml、setup.py、setup.cfg、requirements*.txt、Pipfile、poetry.lock、
+#           tox.ini、mypy.ini、.python-version、constraints.txt
+# ---- 字节码、编译产物与动态库 ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# ---- 打包与分发产物 ----
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ---- 打包工具（PyInstaller 与 pip 日志） ----
+# PyInstaller 通常由脚本按模板生成，需注入日期等信息，故不入库
+*.manifest
+*.spec
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ---- 单元测试与覆盖率报告 ----
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# ---- 国际化翻译编译产物 ----
+*.mo
+*.pot
+
+# ---- 各框架运行时数据 ----
+# Django
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+# Flask
+instance/
+.webassets-cache
+# Scrapy
+.scrapy
+# Sphinx 文档构建
+docs/_build/
+# PyBuilder
+.pybuilder/
+target/
+# Jupyter Notebook
+.ipynb_checkpoints
+# IPython
+profile_default/
+ipython_config.py
+
+# ---- 包与依赖管理 ----
+# pdm：工程级配置不入库；pdm.lock 同理建议入库（库项目可忽略）
+.pdm.toml
+.pdm-python
+.pdm-build/
+# PEP 582（pyflow / pdm）
+__pypackages__/
+
+# ---- 任务队列与科学计算 ----
+# Celery
+celerybeat-schedule
+celerybeat.pid
+# SageMath
+*.sage.py
+
+# ---- 虚拟环境与本地环境配置 ----
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder
+.spyderproject
+.spyproject
+# Rope
+.ropeproject
+# mkdocs
+/site
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+# Pyre
+.pyre/
+# pytype
+.pytype/
+# Cython
+cython_debug/
+
+
+# ---- 2.2 Node.js / JavaScript / TypeScript ----
+# 建议提交：package.json、package-lock.json、pnpm-lock.yaml、yarn.lock、bun.lockb、
+#           tsconfig*.json、.npmrc（团队源配置）、.nvmrc
+# 注意：node_modules/ 统一在 04 分区忽略，此处不重复
+# 各类包管理器调试日志（*.log 已在 2.1.3 覆盖，此处仅补其轮转变体）
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+# Yarn PnP 运行态（releases / plugins / patches / sdks 属团队共享，需入库）
+.pnp.*
+.yarn/unplugged/
+.yarn/build-state.yml
+.yarn/install-state.gz
+# 构建与编译缓存
+*.tsbuildinfo
+.turbo/
+.webpack/
+# 测试与覆盖率
+coverage/
+.nyc_output/
+# 主流框架的输出目录（dist/ 已在 2.1.2 覆盖，此处仅补框架私有目录）
+.next/
+.nuxt/
+.output/
+.svelte-kit/
+.astro/
+.vercel/
+.netlify/
+
+
+# ---- 2.3 Java / JVM（Maven 与 Gradle） ----
+# 建议提交：pom.xml、build.gradle、build.gradle.kts、settings.gradle(.kts)、
+#           gradle.properties、gradle/wrapper/**（含 gradle-wrapper.jar）、
+#           gradlew、gradlew.bat、mvnw、mvnw.cmd、.mvn/wrapper/**
+# 字节码与归档产物
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+# Gradle Wrapper 的 jar 必须入库，反选回来
+!gradle/wrapper/gradle-wrapper.jar
+!**/gradle/wrapper/gradle-wrapper.jar
+# JVM 崩溃与调试残留
+hs_err_pid*
+replay_pid*
+*.hprof
+# Gradle 本地状态（build/、libs/ 已在 2.1.2 覆盖，此处不重复）
+.gradle/
+# 构建工具生成的 IDE 元数据（.project / .idea 已在 03 分区覆盖）
+.classpath
+.factorypath
+.settings/
+# Maven 本地输出（target/ 已在 2.1 覆盖）
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+
+
+# ---- 2.4 Rust ----
+# 建议提交：Cargo.toml、Cargo.lock（可执行程序 / 应用应入库；纯库可选）、
+#           rust-toolchain.toml、rustfmt.toml、clippy.toml
+# 编译输出目录 target/ 已在 2.1 统一忽略，此处不重复
+# rustfmt / rust-analyzer 的备份与本地缓存
+*.rs.bk
+.rustc_info.json
+# 调试与覆盖产物（*.pdb 统一在 2.7 忽略）
+*.profraw
+*.profdata
+*.dSYM
+# Clippy / tarpaulin 本地输出
+tarpaulin-report.*
+lcov.info
+
+
+# ---- 2.5 Swift / Xcode ----
+# 建议提交：Package.swift、Package.resolved、*.xcodeproj/project.pbxproj、
+#           *.xcworkspace/contents.xcworkspacedata、*.xcconfig、*.entitlements、
+#           .swift-version
+# Xcode 用户态数据（含断点、窗口状态、账号）
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+# SwiftPM 本地构建与解析缓存（.build/ 与 build/ 区分：前者为 SwiftPM 输出）
+.build/
+.swiftpm/
+# 构建与分发产物
+DerivedData/
+*.hmap
+*.ipa
+*.dSYM.zip
+# 临时快照与冲突残留
+*.moved-aside
+*.orig
+*.rej
+timeline.xctimeline
+playground.xcworkspace
+# 本地 Swift 包锁文件副本（Package.resolved 应入库，仅在 .swiftpm 内缓存）
+
+
+# ---- 2.6 Go ----
+# 建议提交：go.mod、go.sum、go.work.sum（多模块工作区校验和）
+# 编译产物与测试二进制
+*.exe
+*.test
+*.out
+# 本地多模块工作区文件（个人路径配置，不入库）
+go.work
+# 覆盖率与性能剖析输出
+*.prof
+*.trace
+# 依赖目录（如需 vendor 入库，请用 !vendor/ 反选）
+vendor/
+
+
+# ---- 2.7 C / C++ ----
+# 建议提交：CMakeLists.txt、*.cmake、*.cmake.in、Makefile.am、configure.ac、
+#           conanfile.txt、vcpkg.json
+# 对象文件与静态库（*.so 已在 2.1.1 覆盖，动态库其余后缀在此补齐）
+*.o
+*.obj
+*.lo
+*.la
+*.a
+*.lib
+*.dll
+*.dylib
+*.lai
+.libs/
+# 调试与预编译产物
+*.gch
+*.pch
+*.ilk
+*.pdb
+*.idb
+*.sdf
+*.opensdf
+*.suo
+*.exp
+# CMake 生成物（build/ 已在 2.1.2 覆盖）
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+cmake_install.cmake
+install_manifest.txt
+CTestTestfile.cmake
+# Autotools / Make 生成物
+aclocal.m4
+autom4te.cache/
+compile_commands.json/
+config.status
+libtool
+stamp-h1
+.deps/
+
+
+# ==========================================================================
+# 03. 编辑器与 IDE
+# ==========================================================================
+
+# VS Code：忽略各级 .vscode 工作区内容，仅保留推荐扩展清单（可入库）
+**/.vscode/*
+!.vscode/extensions.json
+
+# JetBrains 系列
+.idea
+
+# Eclipse / 通用工程文件
+.project
+
+# HBuilderX
+.hbuilderx
+
+# macOS Finder 属性文件
+.DS_Store
+
+
+# ==========================================================================
+# 04. 项目本地数据
+# ==========================================================================
+# 通用缓存目录（含 .cache，由 *cache* 一并覆盖）
+.cache
+*cache*
+
+# 本地私有数据
+.local
+
+# 审计中间产物
+_audit
+
+# Node 依赖
+node_modules
