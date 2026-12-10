@@ -105,6 +105,7 @@
 
 # Pay
 ###### 【- 任意邮箱】 【* 稳定】【[跑路反馈](https://github.com/limbopro/Paolujichang)】
+###### 【2026-12 筛选通过：满 2 年·支持三方订阅·无跑路差评】【◐ 年限不足或口径待核】【历史事件已恢复】【⚠ 建议清理】【‹待核› 链接/注册方式/线路类型未核】
 #### 不限制在线
 | [*直连/中转*]()                                                                                                                      |
 |--------------------------------------------------------------------------------------------------------------------------------------|
@@ -119,9 +120,7 @@
 | [6/季-100G/月 FG](https://feigou.idsduf.com//#/register?code=fdFqcdOt) [](https://2x.ffg-g.net/)                                     |
 | [- 5/月-100G/月 WindyCloud](https://portal.passgfw.top/#/register)                                                                   |
 | [- 5/月-100G/月 云安云](https://yay520.com/)                                                                                         |
-| [- 5/月-100G/月 ChiguaYun](https://chiguayun.com/#/register)                                                                         |
 | [9/月-120G/月 渔云](https://cloudfisher.net/web/#/login?code=I2lj0vUP)                                                               |
-| [- 10.9/月-222G/月 红杏云](https://hongxingdl.com/)                                                                                  |
 | [13.88/月-100G/月 果粒橙](https://guolicheng.cc/)                                                                                    |
 | [- 14.9/月-130G/月 魔戒](https://mojie.me/#/register?aff=Gu3iS0ty)                                                                   |
 | [19.9/月-210G/月 快冲云](https://wzjmcabhhure.github.io/)                                                                            |
@@ -149,13 +148,18 @@
 | [20/月-210G/月 CordCloud](https://www.cordc.net/)                                                                                    |
 | [29/月-120G/月 速子云](https://tachyun.com/)                                                                                         |
 | [* 105/季-100G/月 KyCloud](https://mvipcloud.xyz/)                                                                                   |
+| 未标注 雪橇云 · 2017 · Surge/Shadowrocket/ClashX ‹链接待补› |
+| 未标注 大哥云 · 2020 · 线路未标注 ‹待核› |
+| 未标注 奈云 · 2021 · Surge/QuantumultX/ClashX ‹链接待补› |
+| 未标注 狗狗云 · 2021 · 海外团队 ‹待核› |
+| 未标注 ssLinks · 2022 · 称支持多客户端 ‹待核› |
+| 未标注 极光云 · 三年老牌 · Clash/Shadowrocket/v2rayN ‹待核› |
 
 | [*中转/BGP*]()                                                                                                          |
 |-------------------------------------------------------------------------------------------------------------------------|
 | [*注册无验证*]()                                                                                                        |
 | [15/月-100G/月 龙猫云 Totoro Cloud 4](https://totorocloud.cc/register?code=8JnnPAyd)                                    |
 | [15.05/月-251G/月 prprCloud](https://prprcloud.com/)                                                                    |
-| [- 18/月-100G/月 Miaona](https://miaona.co/#/register)                                                                  |
 | [20/月-200G/月 肥猫云 FATCAT](https://www.fatcatcf.com/register)                                                        |
 | [* - 20/月-100G/月 老猫云](https://88laomao.com/#/register) [](https://laomao.biz/)                                     |
 | [- 20.53/月-120G/月 nicess](https://client.nicess.one/register.php)                                                     |
@@ -173,13 +177,13 @@
 | [22.99/月-80G/月 Bitz Net](https://www.bitzconnect.com/)                                                                |
 | [23/月-150G/月 Hutao](https://hutao.cloud/auth/register)                                                                |
 | [24.9/月-100G/月 tomatocloud](https://tomatocloud.me/)                                                                  |
-| [24.9/月-100G/月 Web3加速器](https://web3vpn.net/)                                                                      |
 | [25/月-100G/月 miyun 觅云](https://www.miyun.la/)                                                                       |
 | [26/月-200G/月 GTK PW](https://board.gtk.pw/#/home)                                                                     |
 | [* 29/月-120G/月 速子云](https://tachyun.com/) [](https://vsizi.com//)                                                  |
 | [42/月-300G/月 ENET](https://www.iplce.net)                                                                             |
 | [50/月-200G/月 Element](https://www.yuansu.app/)                                                                        |
 | [99/月-300G/月 V2 Network](https://v2cn.com/)                                                                           |
+| 12/月-150G/月 夜煞云](https://1.yeshayun.com |
 |                                                                                                                         |
 
 #### 限制在线
@@ -201,22 +205,16 @@
 | [* 99/年-100G/月 一枝红杏](https://order.yizhihongxing.org/)                                     |
 | [9.9/月-100G/月 贝雪云](https://www.besnow.org/index.php#/register)                              |
 | [10/月-188G/月 Echo](https://echonetwork.club/#/login)                                           |
-| [10/月-100G/月 疾风云](https://jifengcloud.net/auth/register) [](https://jifengcloud.info/)      |
 | [128/年-200G/月 小飞象](https://xiaofeixiang.top/#/register)                                     |
 | [138/年-150G/月 奈思云](https://www.naisii.com/)                                                 |
 | [12.8/月-88G/月 纷达](https://fenda.cloud/auth/register)                                         |
 | [14.9/月-320G/月 闪电](https://shandiancn.com/#/register?code=TzemLQ9y) [](https://sd.369.cyou/) |
-| [15.9/月-100G/月 蓝帆云](https://lanfan.cloud/portal/register)                                   |
-| [* 16/月-100G/月 猫熊网络](https://mxwljsq.com/auth/register)                                    |
 | [19.99/月-300G/月 云海互联](https://oceancloud.asia/#/home)                                      |
 
 | [*中转/BGP*]()                                                                                                      |
 |---------------------------------------------------------------------------------------------------------------------|
 | [*注册无验证*]()                                                                                                    |
-| [- 15/月-100G/月 ss-id](https://ss-id.com/#/register)                                                               |
-| [15/月-100G/月 小鸡快跑 Chicken Run](https://xiaojicf.com/#/register)                                               |
 | [15/月-100G/月 linkcube](https://www.linkcube.org/cart.php)                                                         |
-| [15.9/月-100G/月 naiunet](https://www.naiunet.com/#/register)                                                       |
 | [19.9/月-200G/月 7速云](https://7lol.lol/)                                                                          |
 | [* 19.9/月-100G/月 极客云 同](https://jike0.com/auth/register)                                                      |
 | [* 19.9/月-100G/月 速鹰666 同](https://suying666.com/auth/register)                                                 |
@@ -228,16 +226,12 @@
 | [24/月-120G/月 Gatern](https://shuttle.gt-all.com/)                                                                 |
 | [25/月-100G/月 catnet 网猫](https://catnet.369.cyou/)                                                               |
 | [25/月-100G/月 GsouCloud](https://gsoucloud.net/auth/register)                                                      |
-| [- 29/月-200G/月 CreamData 奶油](https://www.naiyovpn.com/)                                                         |
 | [* - 29/月-120G/月 cmy 红莓](https://caomeijump.com/)                                                               |
 | [- 29/月-100G/月 MDSSCLOUD](https://mdss.cloud/#/register) [](https://mdss.369.cyou/)                               |
-| [***** 43+/月-500G/月 Just My Socks](https://justmysocks.net/)                                                      |
+| [* 43+/月-500G/月 Just My Socks](https://justmysocks.net/)                                                      |
 | [* 49/月-120G/月 WgetCloud](https://invite.wgetcloud.ltd/auth/register?code=Y7ytZ1) [](https://wgetcloud.org)       |
 | [* 52/月-200G/月 库洛米](https://www.kuromis.com/)                                                                  |
-| [**************************************************]()                                                              |
-| [**************************************************]()                                                              |
 | [*注册验证*]()                                                                                                      |
-| [9.9/月-384G/月 瑶瑶领先](https://yyssr.org/)                                                                       |
 | [15/月-150G/月 火星联盟](https://a.hxlm.homes/)                                                                     |
 | [17.8/月-200G/月 SS ONE](https://hello36d.com/register)                                                             |
 | [18/月-158G/月 芬达](https://fenda.cloud/auth/register)                                                             |
