@@ -38,3 +38,13 @@ find ~/ -name ".DS_Store" -delete
 | [Launchie](https://launchie.app/)                         |
 | [开源 LaunchNext](https://github.com/RoversX/LaunchNext)  |
 | [开源 LaunchNow](https://github.com/ggkevinnnn/LaunchNow) |
+
+
+Homebrew
+pnpm
+bun
+uv
+Rust
+Java
+
+Maven
