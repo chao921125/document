@@ -41,10 +41,14 @@ find ~/ -name ".DS_Store" -delete
 
 
 Homebrew
+
+hf CLI
+llama
+
+uv
 pnpm
 bun
-uv
 Rust
 Java
-
+MySQL
 Maven
