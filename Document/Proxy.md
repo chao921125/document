@@ -282,7 +282,9 @@
 
 | 免费                                              |
 |--------------------------------------------------------------------------------------------------------|
-| [Throne](https://github.com/throneproj/Throne) |
+| [openrung](https://github.com/openrung/openrung) [openrung](https://openrung.org/zh/)|
+| [usque](https://github.com/GeorgeXie2333/usque-app) |
+| [Aether](https://github.com/CluvexStudio/Aether) |
 
 # 订阅转换地址
 | 订阅转换                                                      |
@@ -305,6 +307,7 @@
 | [CF](https://github.com/cmliu/edgetunnel)                                               |
 | [CF](https://github.com/byJoey/cfnewup)                                                 |
 | [CF](https://github.com/itsyebekhe/nahan)                                               |
+| [CF](https://github.com/CMToolbox/WARP.yaml)                                               |
 
 
 ###### pip install pyyaml
