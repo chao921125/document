@@ -37,8 +37,8 @@ Install MacPorts if you don't already have it, then:
 $ sudo port install git
 ```
 
-## Java
-[JDK 下载](https://www.oracle.com/cn/java/technologies/downloads/)
+## Java 建议使用 brew 安装开源
+[JDK oracle 下载](https://www.oracle.com/cn/java/technologies/downloads/)
 ```text
 Windows 环境下 请务必配置JDK的环境变量
 请下载 LTS 版本，目前对应 21(21.0.3)，长期版本为 JDK8(8u411) 和 JDK11(11.0.23)
