@@ -37,7 +37,7 @@ Install MacPorts if you don't already have it, then:
 $ sudo port install git
 ```
 
-## Java 建议使用 brew 安装开源
+## Java 单独下载安装
 [JDK adoptium 下载](https://adoptium.net/)
 [JDK amazon 下载](https://aws.amazon.com/cn/corretto/)
 [JDK microsoft 下载](https://learn.microsoft.com/zh-cn/java/openjdk/download)

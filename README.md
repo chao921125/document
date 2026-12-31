@@ -16,7 +16,7 @@
 | [Python](./Python/README.md)                       |
 | [NodeJS](./NodeJS/README.md)                       |
 | [Java](./Java/README.md)                           |
-| [Linux](./Linux/README.md)                         |
+| [Linux](System/Linux/README.md)                         |
 | [数据库](./Database/README.md)                     |
 | [小程序](./MiniAPP/README.md)                      |
 | [知识汇总](./Knowledge/README.md)                  |
